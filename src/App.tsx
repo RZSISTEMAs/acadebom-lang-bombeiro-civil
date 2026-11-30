@@ -5,6 +5,8 @@ const whatsappMessage =
   'Olá, ACADEBOM! Quero garantir uma das 20 vagas promocionais do curso de Bombeiro Civil por R$ 899 para a nova turma de 2027.';
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 const officialLogoUrl = 'https://i.imgur.com/RIypr0F.png';
+const heroImageUrl =
+  'https://media.githubusercontent.com/media/RZSISTEMAs/acadebom-lang-bombeiro-civil/main/public/assets/acadebom-bombeiros-hero.webp';
 
 type IconName =
   | 'arrow'
@@ -150,7 +152,7 @@ function App() {
             <p className="microcopy"><Icon name="shield" size={15} /> Atendimento direto e sem compromisso pelo WhatsApp</p>
           </div>
           <div className="hero-visual">
-            <img className="hero-photo" src="/assets/acadebom-bombeiros-hero.webp" alt="Equipe de bombeiros civis em ambiente de treinamento" width="1024" height="1280" fetchPriority="high" decoding="async" />
+            <img className="hero-photo" src={heroImageUrl} alt="Equipe de bombeiros civis em ambiente de treinamento" width="1024" height="1280" fetchPriority="high" decoding="async" />
             <div className="image-vignette" />
             <div className="hero-emblem">
               <img src={officialLogoUrl} alt="Logo oficial ACADEBOM CFBC" width="512" height="512" />
