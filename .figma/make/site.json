@@ -9,7 +9,7 @@
     "icon": "/favicon.png"
   },
   "openGraph": {
-    "image": "/assets/acadebom-social.jpg"
+    "image": "https://media.githubusercontent.com/media/RZSISTEMAs/acadebom-lang-bombeiro-civil/main/public/assets/acadebom-social.jpg"
   },
   "accessibility": {
     "addBypassLinks": false,
