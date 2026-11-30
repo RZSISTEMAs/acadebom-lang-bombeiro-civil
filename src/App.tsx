@@ -4,6 +4,7 @@ const whatsappNumber = '5516991817205';
 const whatsappMessage =
   'Olá, ACADEBOM! Quero garantir uma das 20 vagas promocionais do curso de Bombeiro Civil por R$ 899 para a nova turma de 2027.';
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+const officialLogoUrl = 'https://i.imgur.com/RIypr0F.png';
 
 type IconName =
   | 'arrow'
@@ -99,7 +100,7 @@ function App() {
 
       <header className="navbar">
         <a href="#inicio" className="brand" aria-label="ACADEBOM - início">
-          <img className="brand-logo" src={assetUrl('assets/acadebom-logo.png')} alt="" width="512" height="512" />
+          <img className="brand-logo" src={officialLogoUrl} alt="" width="512" height="512" />
           <span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span>
         </a>
         <nav id="main-navigation" className={menuOpen ? 'nav-links open' : 'nav-links'} aria-label="Navegação principal">
@@ -152,7 +153,7 @@ function App() {
             <img className="hero-photo" src="/assets/acadebom-bombeiros-hero.webp" alt="Equipe de bombeiros civis em ambiente de treinamento" width="1024" height="1280" fetchPriority="high" decoding="async" />
             <div className="image-vignette" />
             <div className="hero-emblem">
-              <img src={assetUrl('assets/acadebom-logo.png')} alt="Logo oficial ACADEBOM CFBC" width="512" height="512" />
+              <img src={officialLogoUrl} alt="Logo oficial ACADEBOM CFBC" width="512" height="512" />
               <span>Centro de Formação<br />Tático Avançado</span>
             </div>
             <div className="availability-card">
@@ -297,7 +298,7 @@ function App() {
 
       <footer>
         <div className="footer-brand">
-          <a href="#inicio" className="brand"><img className="brand-logo footer-logo" src={assetUrl('assets/acadebom-logo.png')} alt="" width="512" height="512" loading="lazy" /><span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span></a>
+          <a href="#inicio" className="brand"><img className="brand-logo footer-logo" src={officialLogoUrl} alt="" width="512" height="512" loading="lazy" /><span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span></a>
           <p>Preparando profissionais para proteger o que realmente importa.</p>
         </div>
         <div><small>CONTATO</small><a href={whatsappUrl} target="_blank" rel="noreferrer">(16) 99181-7205</a></div>
