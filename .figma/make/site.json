@@ -1,0 +1,18 @@
+{
+  "title": "Curso de Bombeiro Civil em Sertãozinho e Ribeirão Preto | ACADEBOM",
+  "description": "Curso de Bombeiro Civil ACADEBOM em Sertãozinho ou Ribeirão Preto. Nova turma 2027 com condição promocional de R$ 899 para as 20 primeiras pessoas.",
+  "language": "pt-BR",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/assets/acadebom-social.jpg"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
