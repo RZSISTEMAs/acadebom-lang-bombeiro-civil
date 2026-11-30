@@ -99,7 +99,7 @@ function App() {
 
       <header className="navbar">
         <a href="#inicio" className="brand" aria-label="ACADEBOM - início">
-          <img className="brand-logo" src="/assets/acadebom-logo.png" alt="" width="512" height="512" />
+          <img className="brand-logo" src={assetUrl('assets/acadebom-logo.png')} alt="" width="512" height="512" />
           <span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span>
         </a>
         <nav id="main-navigation" className={menuOpen ? 'nav-links open' : 'nav-links'} aria-label="Navegação principal">
@@ -152,7 +152,7 @@ function App() {
             <img className="hero-photo" src="/assets/acadebom-bombeiros-hero.webp" alt="Equipe de bombeiros civis em ambiente de treinamento" width="1024" height="1280" fetchPriority="high" decoding="async" />
             <div className="image-vignette" />
             <div className="hero-emblem">
-              <img src="/assets/acadebom-logo.png" alt="Logo oficial ACADEBOM CFBC" width="512" height="512" />
+              <img src={assetUrl('assets/acadebom-logo.png')} alt="Logo oficial ACADEBOM CFBC" width="512" height="512" />
               <span>Centro de Formação<br />Tático Avançado</span>
             </div>
             <div className="availability-card">
@@ -297,7 +297,7 @@ function App() {
 
       <footer>
         <div className="footer-brand">
-          <a href="#inicio" className="brand"><img className="brand-logo footer-logo" src="/assets/acadebom-logo.png" alt="" width="512" height="512" loading="lazy" /><span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span></a>
+          <a href="#inicio" className="brand"><img className="brand-logo footer-logo" src={assetUrl('assets/acadebom-logo.png')} alt="" width="512" height="512" loading="lazy" /><span><strong>ACADEBOM</strong><small>FORMAÇÃO PROFISSIONAL</small></span></a>
           <p>Preparando profissionais para proteger o que realmente importa.</p>
         </div>
         <div><small>CONTATO</small><a href={whatsappUrl} target="_blank" rel="noreferrer">(16) 99181-7205</a></div>
